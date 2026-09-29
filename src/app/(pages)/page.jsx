@@ -1,6 +1,7 @@
+'use client';
+
 import React, { Suspense } from "react";
 import dynamic from "next/dynamic";
-
 import AppData from "@data/app.json";
 
 import HeroSection from "@components/sections/Hero";
@@ -15,14 +16,7 @@ import {PROJECTS_LIST} from "@data/projects/projects";
 const TestimonialSlider = dynamic( () => import("@components/sliders/Testimonial"), { ssr: false } );
 const ProjectsMasonry = dynamic( () => import("@components/ProjectsMasonry"), { ssr: false } );
 
-export const metadata = {
-    title: {
-        default: "Home",
-    },
-    description: AppData.settings.siteDescription,
-}
-
-async function HomeOnePage() {
+function HomeOnePage() {
 
     return (
         <>

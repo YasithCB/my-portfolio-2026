@@ -1,17 +1,14 @@
-/*
-// Use Smooth Scrollbar Effect
-import SmoothScrollbar from 'smooth-scrollbar';
-import OverscrollPlugin from 'smooth-scrollbar/plugins/overscroll';
-import React, { useRef } from "react";
-import {Scrollbar} from 'smooth-scrollbar-react';
-SmoothScrollbar.use(OverscrollPlugin);
-*/
-import dynamic from "next/dynamic";
-
 import Footer from "@layouts/footers/Index";
 import TopBackground from "@layouts/top-background/Index";
+import ClientInfoBar from "@/src/app/_components/ClientInfoBar";
+import AppData from "@data/app.json";
 
-const InfoBar = dynamic( () => import("@layouts/info-bar/Index"), { ssr: false } );
+export const metadata = {
+    title: {
+        default: "Home",
+    },
+    description: AppData.settings.siteDescription,
+};
 
 const PagesLayouts = ({
   children
@@ -27,7 +24,7 @@ const PagesLayouts = ({
         {/* app container */}
         <div className="art-app-container">
 
-          <InfoBar />
+          <ClientInfoBar />
 
           {/* content */}
           <div className="art-content">
