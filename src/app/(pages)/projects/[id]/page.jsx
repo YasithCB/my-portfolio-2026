@@ -7,10 +7,10 @@ import { getSortedProjectsData, getAllProjectsIds, getProjectData } from "@libra
 import CountersSection from "@components/sections/Counters";
 import PartnersSection from "@components/sections/Partners";
 
-const TestimonialSlider = dynamic( () => import("@components/sliders/Testimonial"), { ssr: false } );
-const ImagesFullSlider = dynamic( () => import("@components/sliders/ImagesFull"), { ssr: false } );
-const ImageFull = dynamic( () => import("@components/ImageFull"), { ssr: false } );
-const ImagesGallery = dynamic( () => import("@components/ImagesGallery"), { ssr: false } );
+const TestimonialSlider = dynamic( () => import("@components/sliders/Testimonial"),  );
+const ImagesFullSlider = dynamic( () => import("@components/sliders/ImagesFull"),  );
+const ImageFull = dynamic( () => import("@components/ImageFull"),  );
+const ImagesGallery = dynamic( () => import("@components/ImagesGallery"),  );
 
 import Link from "next/link";
 import {getPaginatedPostsData} from "@library/posts";
